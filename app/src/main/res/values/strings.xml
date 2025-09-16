@@ -1,0 +1,12 @@
+<resources>
+    <!-- Main text in the content area -->
+    <string name="app_name">yjuglobalapp</string>
+    <string name="main_text">Main</string>
+    <!-- Drawer text -->
+    <string name="drawer_text">Drawer</string>
+    <!-- 드로어 열기 / 닫기 문자열 -->
+    <string name="open_drawer">Open Drawer</string>
+    <string name="close_drawer">Close Drawer</string>
+    <!-- 기타 문자열 리소스들 -->
+    <string name="notice_title">공지사항</string>
+</resources>
